@@ -1,0 +1,21 @@
+jak1_residue,jak1_resnum,jak1_aa,structural_motif,dist_to_povorcitinib_10pi_A,min_polar_dist_A,jak2_6bbv_ortholog,jak2_aa,jak2_superposed_dist_to_A1C68_A,jak3_5toz_ortholog,jak3_aa,jak3_superposed_dist_to_A1C68_A,tyk2_4oli_ortholog,tyk2_aa,tyk2_superposed_dist_to_A1C68_A,divergent_across_jak_family,divergent_jak1_vs_jak2
+LEU881,881,L,P-loop (Gly-rich loop),3.892,4.037,LEU855,L,3.309,LEU828,L,4.486,LEU903,L,3.389,False,False
+GLY882,882,G,P-loop (Gly-rich loop),2.989,3.5,GLY856,G,1.628,GLY829,G,3.372,GLY904,G,2.703,False,False
+GLU883,883,E,P-loop (Gly-rich loop),3.008,3.008,LYS857,K,1.652,LYS830,K,2.867,GLU905,E,1.072,True,True
+GLY884,884,G,P-loop (Gly-rich loop),3.283,3.462,GLY858,G,1.917,GLY831,G,1.569,GLY906,G,0.614,False,False
+PHE886,886,F,P-loop (Gly-rich loop),3.054,3.897,PHE860,F,1.627,PHE833,F,2.399,PHE908,F,0.654,False,False
+GLY887,887,G,P-loop (Gly-rich loop),3.214,3.366,GLY861,G,1.256,GLY834,G,2.206,GLY909,G,1.7,False,False
+VAL889,889,V,P-loop (Gly-rich loop),3.637,4.79,VAL863,V,3.133,VAL836,V,3.703,VAL911,V,3.498,False,False
+ALA906,906,A,ATP pocket wall / C-lobe,3.407,5.216,ALA880,A,3.404,ALA853,A,3.592,ALA928,A,3.551,False,False
+LYS908,908,K,Catalytic salt-bridge,2.961,2.961,LYS882,K,2.549,LYS855,K,2.798,LYS930,K,2.184,False,False
+LEU910,910,L,ATP pocket wall / C-lobe,3.83,5.798,LEU884,L,3.784,LEU857,L,4.451,LEU932,L,4.578,False,False
+HIS918,918,H,ATP pocket wall / C-lobe,3.391,3.75,HIS891,H,5.706,GLN864,Q,5.22,HIS940,H,5.566,True,False
+MET956,956,M,Gatekeeper,3.651,5.395,MET929,M,3.625,MET902,M,3.847,MET978,M,3.0,False,False
+GLU957,957,E,Hinge,2.811,2.811,GLU930,E,3.166,GLU903,E,2.957,GLU979,E,3.119,False,False
+PHE958,958,F,Hinge,3.485,4.246,TYR931,Y,3.655,TYR904,Y,3.703,TYR980,Y,4.035,True,True
+LEU959,959,L,Hinge,2.93,2.93,LEU932,L,3.143,LEU905,L,2.776,VAL981,V,3.271,True,False
+ARG1007,1007,R,ATP pocket wall / C-lobe,3.021,3.724,ARG980,R,2.889,ARG953,R,3.277,ARG1027,R,3.296,False,False
+ASN1008,1008,N,ATP pocket wall / C-lobe,3.489,3.786,ASN981,N,3.026,ASN954,N,3.358,ASN1028,N,3.549,False,False
+LEU1010,1010,L,ATP pocket wall / C-lobe,3.519,4.997,LEU983,L,3.503,LEU956,L,3.23,LEU1030,L,3.292,False,False
+GLY1020,1020,G,DFG motif,3.329,3.503,GLY993,G,3.494,ALA966,A,2.793,GLY1040,G,3.886,True,False
+ASP1021,1021,D,DFG motif,3.173,3.618,ASP994,D,3.123,ASP967,D,2.997,ASP1041,D,3.263,False,False

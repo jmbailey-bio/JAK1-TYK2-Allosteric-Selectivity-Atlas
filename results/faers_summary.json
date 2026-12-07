@@ -1,0 +1,37 @@
+{
+  "n_fda_labels_audited": 6,
+  "n_head_to_head_comparisons": 6,
+  "n_primary_endpoint_tests": 69,
+  "n_sensitivity_tests": 110,
+  "n_pso_vs_psa_substrat_tests": 88,
+  "n_ddi_scenarios_total": 12,
+  "n_ddi_estimable_tests": 11,
+  "n_ddi_estimable_dedup_tests": 11,
+  "all_disjoint_zero_overlap": true,
+  "openfda_last_updated": "2026-10-28",
+  "observed_latest_receivedate": "2026-09-30",
+  "total_stray_phrase_reports_excluded": 56,
+  "stray_excluded_by_cohort": {
+    "PsO_PsA_DEUCRAVACITINIB": 28,
+    "PsO_PsA_UPADACITINIB": 11,
+    "PsO_PsA_TOFACITINIB": 4,
+    "AD_ABROCITINIB": 3,
+    "AD_UPADACITINIB": 10,
+    "AA_RITLECITINIB": 0,
+    "AA_BARICITINIB": 0
+  },
+  "tofacitinib_nonqualifying_audit": {
+    "n_tofa_total_exact_ind": 6681,
+    "n_tofa_entry_ind": 2470,
+    "n_tofa_nonqual_denominator": 4211,
+    "pct_tofa_nonqual": 63.03,
+    "nonqual_folliculitis_n": 1473,
+    "nonqual_folliculitis_pct": 34.98,
+    "nonqual_stomatitis_n": 1442,
+    "nonqual_stomatitis_pct": 34.24,
+    "nonqual_pneumonia_n": 1050,
+    "nonqual_pneumonia_pct": 24.93,
+    "nonqual_canada_n": 4031,
+    "nonqual_canada_pct": 95.73
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "n_opentargets_rows": 56,
+  "n_gnomad_genes": 7,
+  "n_clinvar_variants_verified": 8,
+  "n_clinvar_accessions_verified": 8,
+  "n_clinvar_rsids_verified": 8,
+  "n_independent_geo_series": 4,
+  "total_series_biospecimens": 489,
+  "primary_contrast_unique_biospecimens": 351,
+  "paired_sensitivity_nonlesional_biospecimens": 138,
+  "n_primary_contrasts": 5,
+  "panel_genes": [
+    "TYK2",
+    "JAK1",
+    "JAK2",
+    "JAK3",
+    "STAT1",
+    "STAT3",
+    "STAT4",
+    "STAT6",
+    "IL23A",
+    "IL17A",
+    "IL31RA",
+    "OSMR"
+  ],
+  "gse121212_ad_lesional21_only_sensitivity": {
+    "OSMR": {
+      "hedges_g": 3.6566,
+      "q_bh": 1.7176334450493095e-12
+    },
+    "JAK3": {
+      "hedges_g": 2.7348,
+      "q_bh": 2.634941272500607e-08
+    },
+    "STAT1": {
+      "hedges_g": 1.4641,
+      "q_bh": 0.00022605045640676535
+    },
+    "IL31RA": {
+      "hedges_g": 0.788,
+      "q_bh": 0.010173349143184808
+    },
+    "TYK2": {
+      "hedges_g": 1.3576,
+      "q_bh": 3.6443717244237916e-05
+    },
+    "JAK1": {
+      "hedges_g": 0.533,
+      "q_bh": 0.07356881782278724
+    },
+    "IL23A": {
+      "hedges_g": 0.9819,
+      "q_bh": 0.005331530413780628
+    }
+  }
+}

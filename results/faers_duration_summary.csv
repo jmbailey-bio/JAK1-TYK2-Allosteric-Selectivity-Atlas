@@ -1,0 +1,8 @@
+stratum,drug,window_start,window_end,n_stray_phrase_excluded,n_dedup_reports,n_drug_entry_indication,n_drug_entry_suspect_role1,n_with_valid_dates,date_completeness_pct,median_start_to_stop_or_receipt_days,iqr_low_days,iqr_high_days,duration_label
+PsO_PsA,DEUCRAVACITINIB,20220909,20261231,28,1892,1796,1764,435,22.99,43.0,16.0,122.5,"median start-to-stop/receipt duration 43.0 d (IQR 16.0-122.5 d; 0 <= days <= 3,650; n = 435/1892 with dates)"
+PsO_PsA,UPADACITINIB,20220909,20261231,11,5355,4883,4825,2096,39.14,207.5,91.0,442.2,"median start-to-stop/receipt duration 207.5 d (IQR 91.0-442.2 d; 0 <= days <= 3,650; n = 2096/5355 with dates)"
+PsO_PsA,TOFACITINIB,20220909,20261231,4,6681,2470,2283,435,6.51,247.0,52.5,953.0,"median start-to-stop/receipt duration 247.0 d (IQR 52.5-953.0 d; 0 <= days <= 3,650; n = 435/6681 with dates)"
+AD,ABROCITINIB,20220114,20261231,3,2369,2108,2038,687,29.0,120.0,40.5,357.0,"median start-to-stop/receipt duration 120.0 d (IQR 40.5-357.0 d; 0 <= days <= 3,650; n = 687/2369 with dates)"
+AD,UPADACITINIB,20220114,20261231,10,8409,7301,7250,3160,37.58,195.0,84.0,413.2,"median start-to-stop/receipt duration 195.0 d (IQR 84.0-413.2 d; 0 <= days <= 3,650; n = 3160/8409 with dates)"
+AA,RITLECITINIB,20230623,20261231,0,949,946,940,189,19.92,76.0,29.0,249.0,"median start-to-stop/receipt duration 76.0 d (IQR 29.0-249.0 d; 0 <= days <= 3,650; n = 189/949 with dates)"
+AA,BARICITINIB,20230623,20261231,0,807,792,790,119,14.75,241.0,72.0,425.5,"median start-to-stop/receipt duration 241.0 d (IQR 72.0-425.5 d; 0 <= days <= 3,650; n = 119/807 with dates)"

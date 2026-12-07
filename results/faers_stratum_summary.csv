@@ -1,0 +1,7 @@
+comparison_id,stratum,window_start,window_end,drug_a,drug_b,n_a_before_disjoint,n_b_before_disjoint,n_shared_excluded,n_a_disjoint,n_b_disjoint,n_a_entry_ind,n_b_entry_ind,n_a_entry_suspect,n_b_entry_suspect,comparator_b_tier_note
+PsO_PsA__DEUCRA_vs_UPA,Psoriasis / PsA,20220909,20261231,DEUCRAVACITINIB,UPADACITINIB,1892,5355,7,1885,5348,1793,4882.0,1762,4825.0,Individual-record full audit
+PsO_PsA__DEUCRA_vs_TOFA,Psoriasis / PsA,20220909,20261231,DEUCRAVACITINIB,TOFACITINIB,1892,6681,0,1892,6681,1796,2470.0,1764,2283.0,Individual-record full audit
+AD__ABRO_vs_UPA,Atopic Dermatitis,20220114,20261231,ABROCITINIB,UPADACITINIB,2369,8409,104,2265,8305,2040,7232.0,1978,7186.0,Individual-record full audit
+AA__RITLE_vs_BARI,Alopecia Areata,20230623,20261231,RITLECITINIB,BARICITINIB,949,807,14,935,793,934,790.0,929,788.0,Individual-record full audit
+AD__ABRO_vs_DUPI_negctrl,Atopic Dermatitis (Biologic Negative Control),20220114,20261231,ABROCITINIB,DUPILUMAB,2369,219627,330,2039,219627,2010,,1965,,Aggregate OpenFDA report-level counts (n > max_records)
+AD__UPAD_vs_DUPI_negctrl,Atopic Dermatitis (Biologic Negative Control),20220114,20261231,UPADACITINIB,DUPILUMAB,8409,219627,1256,7153,219627,7072,,7057,,Aggregate OpenFDA report-level counts (n > max_records)

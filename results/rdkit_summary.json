@@ -1,0 +1,27 @@
+{
+  "n_reference_compounds": 8,
+  "n_chembl_pubchem_ik14_verified": 8,
+  "n_reference_with_ccd": 5,
+  "n_ccd_ik14_matched_noncovalent": 4,
+  "ccd_mismatch_explanation": "5TOZ:7H4 is the saturated post-reaction covalent adduct of ritlecitinib; connectivity differs from unreacted free drug",
+  "all_reference_ik14_verified": true,
+  "n_analogs": 12,
+  "n_series_a_povorcitinib": 6,
+  "n_series_b_tyk2_allosteric": 6,
+  "all_exact_ccd_verified": true,
+  "all_symmetry_unambiguous": true,
+  "all_zero_unassigned_chiral": true,
+  "inverted_stereo_negative_test_rejected": true,
+  "all_zero_pains": true,
+  "all_zero_brenk": true,
+  "n_veber_pass": 9,
+  "all_veber_pass": false,
+  "qed_range": [
+    0.288,
+    0.456
+  ],
+  "mw_range": [
+    455.49,
+    563.53
+  ]
+}

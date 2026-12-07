@@ -1,0 +1,17 @@
+locus_label,pdb_id,structural_state,residue,resnum,sasa_A2,tien2013_maxasa_A2,normalized_rasa_pct,biological_significance
+TYK2 Pro1104 (rs34536443),4OLI,JH1 isolated (JH2-ablated),PRO1104,1104,2.264,159.0,1.42,True protective autoimmune hypomorph across PsO/SLE/RA/IBD/MS (JH1 C-lobe)
+TYK2 Pro1104 (rs34536443),4OLI,Intact JH2-JH1 tandem,PRO1104,1104,2.264,159.0,1.42,True protective autoimmune hypomorph across PsO/SLE/RA/IBD/MS (JH1 C-lobe)
+TYK2 Ile684 (rs12720356),4OLI,JH2 isolated (JH1-ablated),ILE684,684,2.264,197.0,1.15,"Directionally discordant JH2 variant (PsO protective, IBD risk-increasing; deeply buried)"
+TYK2 Ile684 (rs12720356),4OLI,Intact JH2-JH1 tandem,ILE684,684,2.264,197.0,1.15,"Directionally discordant JH2 variant (PsO protective, IBD risk-increasing; deeply buried)"
+TYK2 Ile684 (rs12720356),8S9A,TYK2 JH2 + zasocitinib (Chain A),ILE684,684,2.264,197.0,1.15,Directionally discordant JH2 variant (deeply buried in 8S9A)
+TYK2 Ile684 (rs12720356),6NZP,"TYK2 JH2 + deucravacitinib (Chain B, complete sidechains)",ILE684,684,1.51,197.0,0.77,Complete ARG679(11/11)/GLU682(9/9) sidechains yield 0.77% rASA (deeply buried)
+TYK2 Ile684 (rs12720356),6NZP,"TYK2 JH2 + deucravacitinib (Chain A, truncated ARG679/GLU682)",ILE684,684,18.869,197.0,9.58,Elevated 9.58% rASA partially driven by 4 missing heavy atoms each in ARG679(7/11) and GLU682(5/9) (removing those 8 atoms from Chain B raises rASA from 0.77% to 5.75%) plus local coordinate differences
+JAK3 Cys909 (covalent ritlecitinib),5TOZ,JAK3 JH1 apo (ligand stripped),CYS909,909,29.529,167.0,17.68,Covalent ritlecitinib site (S-C bond 1.811 A to 7H4:C9)
+JAK3 Cys909 (covalent ritlecitinib),5TOZ,JAK3 JH1 + covalent 7H4,CYS909,909,2.037,167.0,1.22,Covalent ritlecitinib site (S-C bond 1.811 A to 7H4:C9)
+JAK1 Ser963 (Cys909 ortholog),10PI,JAK1 JH1 apo (ligand stripped),SER963,963,9.046,155.0,5.84,JAK1 front-pocket Ser963 ortholog of JAK3 Cys909
+JAK1 Ser963 (Cys909 ortholog),10PI,JAK1 JH1 + povorcitinib,SER963,963,6.782,155.0,4.38,JAK1 front-pocket Ser963 ortholog of JAK3 Cys909
+JAK2 Gly935 (Cys909 ortholog),6BBV,JAK2 JH1 apo (ligand stripped),GLY935,935,22.643,104.0,21.77,JAK2 front-pocket Gly935 ortholog of JAK3 Cys909
+JAK2 Gly935 (Cys909 ortholog),6BBV,JAK2 JH1 + abrocitinib,GLY935,935,15.095,104.0,14.51,JAK2 front-pocket Gly935 ortholog of JAK3 Cys909
+TYK2 Asp988 (Cys909 ortholog),4OLI,Intact TYK2 JH2-JH1 tandem,ASP988,988,93.956,193.0,48.68,TYK2 JH1 front-pocket Asp988 ortholog of JAK3 Cys909
+TYK2 Ala671 (JH2 selectivity gate),8S9A,TYK2 JH2 apo (stripped),ALA671,671,8.547,129.0,6.63,TYK2-unique JH2 Ala671 conferring allosteric pocket selectivity
+TYK2 Ala671 (JH2 selectivity gate),8S9A,TYK2 JH2 + zasocitinib,ALA671,671,8.547,129.0,6.63,TYK2-unique JH2 Ala671 conferring allosteric pocket selectivity

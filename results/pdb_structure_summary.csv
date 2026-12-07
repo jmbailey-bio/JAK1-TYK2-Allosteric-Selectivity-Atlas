@@ -1,0 +1,8 @@
+pdb_id,target,domain,ligand_ccd,ligand_name,resolution_A,release_date,primary_chain,asu_copies,pmid,alignment_reference,n_aligned_global,seq_identity_pct,rmsd_global_A,n_core_le2A,rmsd_core_A,buried_domain_interface_A2,n_missing_residues
+10PI,JAK1,JH1,A1C68,Povorcitinib,1.54,2026-06-10,A,2,42202255,Reference (JAK1 JH1),285,100.0,0.0,285,0.0,,5
+8S9A,TYK2,JH2,ZSB,Zasocitinib (TAK-279),1.83,2023-07-26,A,3,37427891,Aligned to 4OLI JH2,261,99.62,0.891,253,0.548,,28
+6NZP,TYK2,JH2,LB7,Deucravacitinib (BMS-986165),2.35,2019-07-31,A,2,31318208,Aligned to 4OLI JH2,259,100.0,0.854,250,0.649,,31
+4OLI,TYK2,JH2-JH1,2TT,Dual-pocket tool ligand 2TT,2.8,2014-05-28,A,1,24843152,JH1 aligned to 10PI:A; JH2 ref,262,60.31,1.482,242,0.921,717.03,60
+6BBU,JAK1,JH1,D7D,Abrocitinib (PF-04965842),2.08,2018-01-17,A,1,29298069,Aligned to 10PI:A,278,100.0,1.054,262,0.656,,7
+6BBV,JAK2,JH1,D7D,Abrocitinib (PF-04965842),1.8,2018-01-17,A,1,29298069,Aligned to 10PI:A,283,55.12,1.301,263,0.777,,0
+5TOZ,JAK3,JH1,7H4,"Ritlecitinib (PF-06651600, covalent)",1.98,2016-11-09,A,1,27791347,Aligned to 10PI:A,277,53.43,1.526,259,0.728,,8

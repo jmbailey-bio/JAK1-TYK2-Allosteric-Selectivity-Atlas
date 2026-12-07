@@ -1,0 +1,81 @@
+{
+  "n_structures": 7,
+  "10pi_n_heavy_atoms": 36,
+  "10pi_asu_pearson_r": 0.8251,
+  "10pi_top3_exit_atoms": [
+    {
+      "atom_id": "C",
+      "element": "C",
+      "chainA_bound_sasa_A2": 27.926,
+      "chainB_bound_sasa_A2": 13.586
+    },
+    {
+      "atom_id": "C9",
+      "element": "C",
+      "chainA_bound_sasa_A2": 12.076,
+      "chainB_bound_sasa_A2": 15.095
+    },
+    {
+      "atom_id": "F3",
+      "element": "F",
+      "chainA_bound_sasa_A2": 9.704,
+      "chainB_bound_sasa_A2": 5.175
+    }
+  ],
+  "10pi_hinge_glu957_polar_dist_A": 2.811,
+  "10pi_hinge_leu959_polar_dist_A": 2.93,
+  "10pi_n_pocket_contacts_le4A": 20,
+  "10pi_n_divergent_jak_family": 5,
+  "10pi_n_divergent_jak1_vs_jak2": 2,
+  "4oli_buried_jh2_jh1_interface_A2": 717.03,
+  "4oli_n_modeled_residues": 539,
+  "4oli_n_missing_residues": 60,
+  "4oli_missing_gaps": [
+    {
+      "start": 611,
+      "end": 635,
+      "n_missing": 25
+    },
+    {
+      "start": 787,
+      "end": 790,
+      "n_missing": 4
+    },
+    {
+      "start": 872,
+      "end": 888,
+      "n_missing": 17
+    },
+    {
+      "start": 933,
+      "end": 939,
+      "n_missing": 7
+    },
+    {
+      "start": 1035,
+      "end": 1036,
+      "n_missing": 2
+    },
+    {
+      "start": 1114,
+      "end": 1118,
+      "n_missing": 5
+    }
+  ],
+  "8s9a_asu_pearson_r_ab": 0.9973,
+  "8s9a_asu_pearson_r_ac": 0.9877,
+  "8s9a_asu_pearson_r_bc": 0.9853,
+  "6nzp_asu_pearson_r_ab": 0.997,
+  "6nzp_ile684_sidechain_qc": {
+    "chainA_ARG679_heavy": 7,
+    "chainA_GLU682_heavy": 5,
+    "chainB_ARG679_heavy": 11,
+    "chainB_GLU682_heavy": 9
+  },
+  "8s9a_max_jh1_occlusion_A2": 0.0,
+  "8s9a_min_dist_to_jh1_A": 10.406,
+  "6nzp_max_jh1_occlusion_A2": 0.0,
+  "6nzp_min_dist_to_jh1_A": 10.043,
+  "5toz_cys909_covalent_bond_A": 1.811,
+  "5toz_cys909_covalent_atom": "C9"
+}

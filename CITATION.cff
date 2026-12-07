@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, data, or preprint, please cite it as below."
+title: "Allosteric TYK2 JH2 vs. Selective Catalytic JAK1/JAK3 Inhibition in Autoimmune Dermatology: 2026 Povorcitinib Crystal Forensics (10PI/8S9A/6NZP/4OLI), Human Skin Multi-Cohort Genomics, Indication-Stratified FAERS/DDI Safety, and Exit-Vector Analog Design"
+type: software
+authors:
+  - family-names: Bailey
+    given-names: Jacob M.
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    affiliation: "Independent Researcher"
+    email: "jacob.michael.bailey@gmail.com"
+repository-code: "https://github.com/jmbailey-bio/JAK1-TYK2-Allosteric-Selectivity-Atlas"
+doi: "10.5281/zenodo.24919554"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-07"
+keywords:
+  - TYK2
+  - JAK1
+  - JAK3
+  - povorcitinib
+  - deucravacitinib
+  - zasocitinib
+  - autoimmune dermatology
+  - pharmacovigilance
+  - FAERS
+  - structural biology
+  - exit-vector design
