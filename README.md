@@ -1,5 +1,7 @@
 # JAK1–TYK2 Allosteric Selectivity Atlas
 
+Not yet passed internal AI review.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24919554.svg)](https://doi.org/10.5281/zenodo.24919554)
 [![Verified Reproducible](https://github.com/jmbailey-bio/JAK1-TYK2-Allosteric-Selectivity-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/JAK1-TYK2-Allosteric-Selectivity-Atlas/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
