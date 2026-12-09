@@ -3,7 +3,7 @@
 Not yet passed internal AI review.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24919554.svg)](https://doi.org/10.5281/zenodo.24919554)
-[![Verified Reproducible](https://github.com/jmbailey-bio/JAK1-TYK2-Allosteric-Selectivity-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/JAK1-TYK2-Allosteric-Selectivity-Atlas/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/JAK1-TYK2-Allosteric-Selectivity-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/JAK1-TYK2-Allosteric-Selectivity-Atlas/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Allosteric TYK2 JH2 vs. Selective Catalytic JAK1/JAK3 Inhibition in Autoimmune Dermatology: 2026 Povorcitinib Crystal Forensics (`10PI`/`8S9A`/`6NZP`/`4OLI`), Human Skin Multi-Cohort Genomics, Indication-Stratified FAERS/DDI Safety, and Exit-Vector Analog Design**
@@ -12,7 +12,7 @@ Not yet passed internal AI review.
 
 ## Overview
 
-This repository provides a 100% live-verified, reproducible computational translational atlas integrating four primary data modalities:
+This repository provides a computational translational atlas integrating four primary data modalities:
 
 1. **Human Genetics & Multi-Cohort Skin Genomics (`scripts/01_genomics_and_geo_cohorts.py`):** Open Targets v4 GraphQL target–disease scores (`56` pairs), Open Targets/gnomAD purifying constraint (`LOEUF`/`pLI`/`mis_z`), live UniProtKB + strict token-bounded ClinVar exact allele and `VCV` accession verification (`8/8` variants verified), and differential expression across `4` independent human autoimmune skin GEO series (`489` total biospecimens: `351` unique biospecimens in `5` primary contrasts + `138` non-lesional samples in paired sensitivity; `GSE121212`, `GSE13355`, `GSE68801`, `GSE151243`) spanning psoriasis, atopic dermatitis, alopecia areata, and hidradenitis suppurativa.
 2. **Untruncated 2026 FDA Labels, Disjoint FAERS Forensics & Cluster-Deduplicated DDI Audit (`scripts/02_openfda_faers_ddi_and_labels.py`, `tests/test_openfda_fetch.py`):** Full 2026 FDA prescribing information (`SOTYKTU`, `RINVOQ` via DailyMed SPL XML v2, `CIBINQO`, `LITFULO`, `OLUMIANT`, `XELJANZ`), contemporaneous (`2022–2026`; observed latest `receivedate = 2026-09-30`, OpenFDA snapshot `2026-10-28`) strictly disjoint (`0` shared `safetyreportid`s) head-to-head FAERS stratification across PsO/PsA (including pure `PSORIASIS`-only vs. pure `PSORIATIC ARTHROPATHY`-only sub-stratification), AD (calibrated against exact-indication aggregate `dupilumab` negative control, `n = 219,627`), and AA across all five FDA Boxed Warning domains plus Section 5 cytopenia with drug-entry Suspect (`drugcharacterization = 1`) sensitivity checks, `11` estimable (`12` total) label-anchored exact two-sided Fisher DDI tests incorporating systemic ketoconazole filtering and heuristic union-find patient-cluster deduplication sensitivity bounds, and `26` offline unit tests.
